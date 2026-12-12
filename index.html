@@ -1120,6 +1120,20 @@ footer{background:#090d0b;border:0}
 #workspace-control .small-label{
  color:var(--control-accent);
 }
+
+.release-sprint{padding:76px 0;border-bottom:1px solid var(--line);background:linear-gradient(135deg,rgba(208,247,122,.07),transparent 55%)}
+.release-sprint-grid{display:grid;grid-template-columns:1fr .78fr;gap:44px;align-items:center}
+.release-sprint h2{font-size:clamp(34px,4vw,58px);line-height:.98;letter-spacing:-2.5px;margin:14px 0 20px;max-width:760px}
+.release-sprint p{color:var(--muted);max-width:680px}
+.release-sprint .release-price{color:var(--lime);font-size:30px;font-weight:800;margin:18px 0 4px}
+.release-sprint .release-note{font-size:13px;margin-top:0}
+.release-sprint ul{padding-left:20px;color:var(--ink)}
+.release-sprint li{margin:10px 0}
+.release-sprint .release-card{border:1px solid var(--line);background:var(--panel);border-radius:var(--radius);padding:28px}
+.release-sprint .release-card h3{margin:0 0 14px;font-size:20px}
+.release-sprint .release-cta{display:inline-flex;align-items:center;gap:12px;margin-top:14px;padding:13px 18px;border-radius:8px;background:var(--lime);color:var(--bg);font-weight:800}
+.release-sprint .release-foot{font-size:12px;margin-top:16px}
+@media(max-width:760px){.release-sprint{padding:54px 0}.release-sprint-grid{grid-template-columns:1fr;gap:22px}.release-sprint .release-card{padding:22px}}
 </style>
 </head>
 <body id="inicio">
@@ -1600,6 +1614,29 @@ Esperando objetivo autorizado…</div><div id="scan-findings" class="scan-findin
     <h3>Model agnostic</h3>
    </article>
   </div>
+ </div>
+</section>
+<section class="release-sprint" id="qa-release-sprint" aria-labelledby="release-sprint-title">
+ <div class="wrap release-sprint-grid">
+  <div>
+   <p class="label">BREAKERS · SERVICIO PILOTO</p>
+   <h2 id="release-sprint-title">PUBLICÁ CON MENOS DUDAS.</h2>
+   <p>Una revisión manual, enfocada en los recorridos que más importan de tu producto. Usamos el criterio de QA de BREAKERS para encontrar fallas reproducibles y ordenar qué conviene corregir antes del próximo release.</p>
+   <ul>
+    <li>Revisión de hasta 2 flujos críticos en un entorno autorizado.</li>
+    <li>Hallazgos con pasos para reproducir y evidencia.</li>
+    <li>Riesgos priorizados y recomendación de salida.</li>
+    <li>Una reinspección breve después de tus correcciones.</li>
+   </ul>
+   <p class="release-foot">No es una auditoría de seguridad ni una certificación. El alcance se limita a las cuentas y entornos que el cliente autorice.</p>
+  </div>
+  <aside class="release-card">
+   <h3>QA Release Sprint</h3>
+   <p class="release-price">USD 99</p>
+   <p class="release-note">Precio piloto para las primeras 3 revisiones · entrega en 48 h desde que recibimos acceso y alcance.</p>
+   <a class="release-cta" href="https://wa.me/541164627789?text=Hola%2C%20quiero%20reservar%20el%20piloto%20QA%20Release%20Sprint%20de%20USD%2099.%20Mi%20producto%20es%20____%20y%20quiero%20revisar%20estos%20flujos%3A%20____." target="_blank" rel="noopener">Reservar revisión <span aria-hidden="true">↗</span></a>
+   <p class="release-foot">Para equipos pequeños que necesitan una mirada senior antes de publicar.</p>
+  </aside>
  </div>
 </section>
 <section class="final-cta" id="contacto" aria-labelledby="final-cta-title">
