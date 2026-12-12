@@ -5,7 +5,7 @@ Equipos pequeños con un release próximo pagarán por una revisión de QA acota
 
 ## Oferta de prueba
 - USD 99 para las primeras 3 revisiones.
-- Hasta 2 flujos críticos de una aplicación, en un entorno y cuentas autorizados por el cliente.
+- Hasta 4 horas totales de trabajo QA; 2 flujos críticos de una aplicación, en un entorno y cuentas autorizados por el cliente.
 - Hallazgos reproducibles con evidencia, priorización de riesgo y recomendación de salida.
 - Una reinspección breve luego de las correcciones.
 - Entrega dentro de 48 horas desde la recepción del acceso y alcance.
